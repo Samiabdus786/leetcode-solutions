@@ -139,6 +139,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [0509-fibonacci-number](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0812-largest-triangle-area) |
+| [0836-rectangle-overlap](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -310,6 +311,7 @@ This repository contains my accepted LeetCode solutions in Python.
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0812-largest-triangle-area) |
+| [0836-rectangle-overlap](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 ## Polygons
 |  |
 | ------- |
