@@ -50,6 +50,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -71,6 +72,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [0680-valid-palindrome-ii](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Sorting
 |  |
 | ------- |
@@ -237,6 +239,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [0067-add-binary](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Recursion
 |  |
 | ------- |
