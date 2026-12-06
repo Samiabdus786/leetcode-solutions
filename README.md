@@ -228,6 +228,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [0557-reverse-words-in-a-string-iii](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0696-count-binary-substrings) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2409-count-days-spent-together](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 ## Simulation
@@ -235,6 +236,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | ------- |
 | [0067-add-binary](https://github.com/Samiabdus786/leetcode-solutions/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Recursion
 |  |
 | ------- |
