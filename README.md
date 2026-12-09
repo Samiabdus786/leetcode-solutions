@@ -90,6 +90,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [3536-maximum-product-of-two-digits](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -149,6 +150,7 @@ This repository contains my accepted LeetCode solutions in Python.
 | [1201-ugly-number-iii](https://github.com/Samiabdus786/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [2965-find-missing-and-repeated-values](https://github.com/Samiabdus786/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3536-maximum-product-of-two-digits](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Samiabdus786/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
